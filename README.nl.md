@@ -11,6 +11,14 @@
 
 [Arcae · Nederlands → Save Garage 1.70.0 · Demo (nl)](docs/showcase/README.md)
 
+[Galerij · 中文 / Čeština](press/README.md)
+
+<details><summary>Voertuigeditor · Save Garage / NotHGM · GIF</summary>
+
+[![Voertuigeditor](https://raw.githubusercontent.com/NotHGM/save-garage/4113549e9ddccd00e7b3485b0cc9c280ce18aa3a/assets/screens/garage-car-editor-studio.gif)](https://github.com/NotHGM/save-garage#readme)
+
+</details>
+
 ## 1 · Installatie
 
 Sluit Save Garage, maak een reservekopie van je spelgegevens en controleer het script. Voer de opdracht uit in een normaal PowerShell-venster.

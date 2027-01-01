@@ -10,6 +10,14 @@
 
 手機瀏覽器配對 → 選擇主機 → 進入 Xbox 雲端存檔頁面。後兩張為示範資料下的編輯器畫面，未連接個人帳號。 [Screenshots](docs/showcase/README.md)
 
+[實拍與宣傳素材 · 中文 / Čeština](press/README.md)
+
+<details><summary>上游示範 · 修改車漆、輪圈和外觀 · Save Garage / NotHGM · GIF</summary>
+
+[![上游示範 · 修改車漆、輪圈和外觀](https://raw.githubusercontent.com/NotHGM/save-garage/4113549e9ddccd00e7b3485b0cc9c280ce18aa3a/assets/screens/garage-car-editor-studio.gif)](https://github.com/NotHGM/save-garage#readme)
+
+</details>
+
 ## 我該選哪一種？
 
 | 你的使用場景 | 安裝時輸入 | 之後打開甚麼 |

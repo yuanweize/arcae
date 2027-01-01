@@ -11,6 +11,14 @@
 
 [Arcae · Čeština → Save Garage 1.70.0 · Demo (cs)](docs/showcase/README.md) Český překlad editoru je zatím návrh pro původní projekt.
 
+[Galerie · 中文 / Čeština](press/README.md)
+
+<details><summary>Úpravy vozidel · Save Garage / NotHGM · GIF</summary>
+
+[![Úpravy vozidel](https://raw.githubusercontent.com/NotHGM/save-garage/4113549e9ddccd00e7b3485b0cc9c280ce18aa3a/assets/screens/garage-car-editor-studio.gif)](https://github.com/NotHGM/save-garage#readme)
+
+</details>
+
 ## 1 · Instalace
 
 Ukončete Save Garage, zálohujte hry a zkontrolujte skript. Příkaz spusťte na PC v běžném PowerShellu.

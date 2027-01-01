@@ -11,6 +11,14 @@
 
 [Arcae · Български → Save Garage 1.70.0 · Demo (en)](docs/showcase/README.md)
 
+[Галерия · 中文 / Čeština](press/README.md)
+
+<details><summary>Редактор на автомобили · Save Garage / NotHGM · GIF</summary>
+
+[![Редактор на автомобили](https://raw.githubusercontent.com/NotHGM/save-garage/4113549e9ddccd00e7b3485b0cc9c280ce18aa3a/assets/screens/garage-car-editor-studio.gif)](https://github.com/NotHGM/save-garage#readme)
+
+</details>
+
 ## 1 · Инсталиране
 
 Затворете Save Garage, архивирайте записите и проверете скрипта. Изпълнете командата в обикновен PowerShell.

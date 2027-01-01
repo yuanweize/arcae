@@ -11,6 +11,14 @@
 
 [Arcae · Català → Save Garage 1.70.0 · Demo (en)](docs/showcase/README.md)
 
+[Galeria · 中文 / Čeština](press/README.md)
+
+<details><summary>Editor de cotxes · Save Garage / NotHGM · GIF</summary>
+
+[![Editor de cotxes](https://raw.githubusercontent.com/NotHGM/save-garage/4113549e9ddccd00e7b3485b0cc9c280ce18aa3a/assets/screens/garage-car-editor-studio.gif)](https://github.com/NotHGM/save-garage#readme)
+
+</details>
+
 ## 1 · Instal·lació
 
 Tanca Save Garage, fes una còpia de les partides i revisa l’script. Executa l’ordre en una finestra normal del PowerShell.

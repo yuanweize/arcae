@@ -11,6 +11,14 @@
 
 [Arcae · Eesti → Save Garage 1.70.0 · Demo (en)](docs/showcase/README.md)
 
+[Galerii · 中文 / Čeština](press/README.md)
+
+<details><summary>Sõidukite muutmine · Save Garage / NotHGM · GIF</summary>
+
+[![Sõidukite muutmine](https://raw.githubusercontent.com/NotHGM/save-garage/4113549e9ddccd00e7b3485b0cc9c280ce18aa3a/assets/screens/garage-car-editor-studio.gif)](https://github.com/NotHGM/save-garage#readme)
+
+</details>
+
 ## 1 · Paigaldus
 
 Sulge Save Garage, varunda salvestused ja kontrolli skripti. Käivita käsk tavalises PowerShelli aknas.

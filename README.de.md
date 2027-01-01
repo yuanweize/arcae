@@ -11,6 +11,14 @@
 
 [Arcae · Deutsch → Save Garage 1.70.0 · Demo (de)](docs/showcase/README.md)
 
+[Galerie · 中文 / Čeština](press/README.md)
+
+<details><summary>Fahrzeugeditor · Save Garage / NotHGM · GIF</summary>
+
+[![Fahrzeugeditor](https://raw.githubusercontent.com/NotHGM/save-garage/4113549e9ddccd00e7b3485b0cc9c280ce18aa3a/assets/screens/garage-car-editor-studio.gif)](https://github.com/NotHGM/save-garage#readme)
+
+</details>
+
 ## 1 · Installation
 
 Beende Save Garage, sichere deine Spielstände und prüfe das Skript. Führe den Befehl auf dem PC in einer normalen PowerShell aus.

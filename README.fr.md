@@ -11,6 +11,14 @@
 
 [Arcae · Français → Save Garage 1.70.0 · Demo (fr)](docs/showcase/README.md)
 
+[Galerie · 中文 / Čeština](press/README.md)
+
+<details><summary>Éditeur de véhicules · Save Garage / NotHGM · GIF</summary>
+
+[![Éditeur de véhicules](https://raw.githubusercontent.com/NotHGM/save-garage/4113549e9ddccd00e7b3485b0cc9c280ce18aa3a/assets/screens/garage-car-editor-studio.gif)](https://github.com/NotHGM/save-garage#readme)
+
+</details>
+
 ## 1 · Installation
 
 Fermez Save Garage, sauvegardez vos parties et vérifiez le script. Lancez la commande sur le PC dans PowerShell sans élévation.

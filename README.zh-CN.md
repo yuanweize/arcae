@@ -10,6 +10,14 @@
 
 手机浏览器配对 → 选择主机 → 进入 Xbox 云存档页面。后两张是演示数据下的编辑器实拍，未连接个人账号。 [Screenshots](docs/showcase/README.md)
 
+[实拍与宣传素材 · 中文 / Čeština](press/README.md)
+
+<details><summary>上游演示 · 改车漆、轮毂和外观 · Save Garage / NotHGM · GIF</summary>
+
+[![上游演示 · 改车漆、轮毂和外观](https://raw.githubusercontent.com/NotHGM/save-garage/4113549e9ddccd00e7b3485b0cc9c280ce18aa3a/assets/screens/garage-car-editor-studio.gif)](https://github.com/NotHGM/save-garage#readme)
+
+</details>
+
 ## 我该选哪一种？
 
 | 你的使用场景 | 安装时输入 | 之后打开什么 |

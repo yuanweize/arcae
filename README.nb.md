@@ -11,6 +11,14 @@
 
 [Arcae · Norsk bokmål → Save Garage 1.70.0 · Demo (en)](docs/showcase/README.md)
 
+[Galleri · 中文 / Čeština](press/README.md)
+
+<details><summary>Bilredigering · Save Garage / NotHGM · GIF</summary>
+
+[![Bilredigering](https://raw.githubusercontent.com/NotHGM/save-garage/4113549e9ddccd00e7b3485b0cc9c280ce18aa3a/assets/screens/garage-car-editor-studio.gif)](https://github.com/NotHGM/save-garage#readme)
+
+</details>
+
 ## 1 · Installasjon
 
 Lukk Save Garage, ta sikkerhetskopi av lagrede spill og se gjennom skriptet. Kjør kommandoen i et vanlig PowerShell-vindu.

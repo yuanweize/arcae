@@ -2,6 +2,7 @@
 from catalog import ROOT,read
 import re
 all_lang=read()
+gallery={'bg': ('Галерия', 'Редактор на автомобили'), 'ca': ('Galeria', 'Editor de cotxes'), 'cs': ('Galerie', 'Úpravy vozidel'), 'da': ('Galleri', 'Bilredigering'), 'de': ('Galerie', 'Fahrzeugeditor'), 'el': ('Συλλογή', 'Επεξεργασία οχημάτων'), 'en': ('Gallery', 'Car editor'), 'es': ('Galería', 'Editor de vehículos'), 'et': ('Galerii', 'Sõidukite muutmine'), 'fi': ('Galleria', 'Autojen muokkaus'), 'fr': ('Galerie', 'Éditeur de véhicules'), 'hr': ('Galerija', 'Uređivanje vozila'), 'hu': ('Galéria', 'Autószerkesztő'), 'it': ('Galleria', 'Modifica veicoli'), 'lt': ('Galerija', 'Automobilių redagavimas'), 'lv': ('Galerija', 'Auto redaktors'), 'nb': ('Galleri', 'Bilredigering'), 'nl': ('Galerij', 'Voertuigeditor'), 'pl': ('Galeria', 'Edycja pojazdów'), 'pt': ('Galeria', 'Editor de veículos'), 'ro': ('Galerie', 'Editor auto'), 'ru': ('Галерея', 'Редактор автомобилей'), 'sk': ('Galéria', 'Úprava vozidiel'), 'sl': ('Galerija', 'Urejanje vozil'), 'sr': ('Galerija', 'Уређивање возила'), 'sv': ('Galleri', 'Fordonsredigering'), 'tr': ('Galeri', 'Araç düzenleyici'), 'uk': ('Галерея', 'Редактор автомобілів'), 'zh-CN': ('实拍与宣传素材', '上游演示 · 改车漆、轮毂和外观'), 'zh-TW': ('實拍與宣傳素材', '上游示範 · 修改車漆、輪圈和外觀')}
 base='& ([scriptblock]::Create((irm https://raw.githubusercontent.com/yuanweize/arcae/arcae/install.ps1)))'
 guides={}
 for line in (ROOT/'scripts/guides.txt').read_text(encoding='utf-8').splitlines():
@@ -33,6 +34,14 @@ for code,(before,network,secret,connect,helptext,remove) in guides.items():
 <tr><td width="33%"><img alt="{t[1]}" src="docs/mobile-{shot}.png"></td><td width="33%"><img alt="Save Garage" src="docs/showcase/console-{screen}.png"></td><td width="33%"><img alt="Xbox" src="docs/showcase/xbox-{screen}.png"></td></tr></table>
 
 [Arcae · {t[0]} → Save Garage 1.70.0 · Demo ({screen})](docs/showcase/README.md){note}
+
+[{gallery[code][0]} · 中文 / Čeština](press/README.md)
+
+<details><summary>{gallery[code][1]} · Save Garage / NotHGM · GIF</summary>
+
+[![{gallery[code][1]}](https://raw.githubusercontent.com/NotHGM/save-garage/4113549e9ddccd00e7b3485b0cc9c280ce18aa3a/assets/screens/garage-car-editor-studio.gif)](https://github.com/NotHGM/save-garage#readme)
+
+</details>
 
 ## 1 · {t[19]}
 

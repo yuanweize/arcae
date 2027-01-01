@@ -11,6 +11,14 @@
 
 [Arcae · Latviešu → Save Garage 1.70.0 · Demo (en)](docs/showcase/README.md)
 
+[Galerija · 中文 / Čeština](press/README.md)
+
+<details><summary>Auto redaktors · Save Garage / NotHGM · GIF</summary>
+
+[![Auto redaktors](https://raw.githubusercontent.com/NotHGM/save-garage/4113549e9ddccd00e7b3485b0cc9c280ce18aa3a/assets/screens/garage-car-editor-studio.gif)](https://github.com/NotHGM/save-garage#readme)
+
+</details>
+
 ## 1 · Instalēšana
 
 Aizveriet Save Garage, izveidojiet spēļu saglabājumu kopiju un pārbaudiet skriptu. Palaidiet komandu parastā PowerShell logā.

@@ -11,6 +11,14 @@
 
 [Arcae · Română → Save Garage 1.70.0 · Demo (en)](docs/showcase/README.md)
 
+[Galerie · 中文 / Čeština](press/README.md)
+
+<details><summary>Editor auto · Save Garage / NotHGM · GIF</summary>
+
+[![Editor auto](https://raw.githubusercontent.com/NotHGM/save-garage/4113549e9ddccd00e7b3485b0cc9c280ce18aa3a/assets/screens/garage-car-editor-studio.gif)](https://github.com/NotHGM/save-garage#readme)
+
+</details>
+
 ## 1 · Instalare
 
 Închide Save Garage, fă o copie a salvărilor și verifică scriptul. Rulează comanda în PowerShell fără privilegii de administrator.

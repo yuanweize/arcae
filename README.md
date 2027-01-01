@@ -12,6 +12,14 @@
 
 Pair in your browser → choose a console → open Xbox cloud saves. Editor screens use sample state, without a personal account. [Screenshots](docs/showcase/README.md)
 
+[Gallery · 中文 / Čeština](press/README.md)
+
+<details><summary>Car editor · Save Garage / NotHGM · GIF</summary>
+
+[![Car editor](https://raw.githubusercontent.com/NotHGM/save-garage/4113549e9ddccd00e7b3485b0cc9c280ce18aa3a/assets/screens/garage-car-editor-studio.gif)](https://github.com/NotHGM/save-garage#readme)
+
+</details>
+
 ## Install
 
 Open a regular Windows PowerShell console on Windows 10 or 11 x64. Close other Save Garage instances first. Run this command only after reviewing [the installer](install.ps1). It downloads and executes code from this repository.
