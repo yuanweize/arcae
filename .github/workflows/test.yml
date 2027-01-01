@@ -24,3 +24,7 @@ jobs:
         run: |
           $null = [scriptblock]::Create((Get-Content install.ps1 -Raw))
           ./install.ps1 -StageOnly -Root "$env:RUNNER_TEMP\Arcae smoke"
+      - name: Pair and start the official engine on loopback
+        if: github.event_name != 'pull_request'
+        shell: powershell
+        run: ./.github/workflows/smoke.ps1
