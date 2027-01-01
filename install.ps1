@@ -309,7 +309,7 @@ if (-not [IO.Path]::IsPathRooted($Root)) { throw (Message e1 'Use an absolute in
 [Net.ServicePointManager]::SecurityProtocol = [Net.SecurityProtocolType]::Tls12
 $ProgressPreference = 'SilentlyContinue'
 $version = 'v0.2.0'
-$expected = '811024b5097d5d4b6617c7d90a96378467a4b2c4f32dfd1a2d1a4aca454815d4'
+$expected = '8bd191b4b0778d623c44580659a9773d7c91d3f2e0663a167f181155517a6178'
 New-Item -ItemType Directory -Force -Path $Root | Out-Null
 $Root = (Get-Item -LiteralPath $Root).FullName
 $exe = Join-Path $Root "arcae-$version.exe"

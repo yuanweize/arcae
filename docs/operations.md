@@ -10,7 +10,7 @@ Use the Go version in go.mod. Run from the arcae branch.
 go mod verify
 go vet ./...
 go test -v ./...
-GOOS=windows GOARCH=amd64 go build -trimpath -ldflags="-s -w" -o arcae-win-x64.exe .
+GOOS=windows GOARCH=amd64 go build -buildvcs=false -trimpath -ldflags="-s -w" -o arcae-win-x64.exe .
 ```
 
 The embedded interface has no runtime npm dependency. To stage the installer without creating a shortcut, changing firewall rules or launching an editor, run in a checked-out copy on Windows.
