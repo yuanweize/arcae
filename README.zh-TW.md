@@ -6,7 +6,9 @@
 
 [English](README.md) · [简体中文](README.zh-CN.md) · [全部語言](LANGUAGES.md) · [下載與校驗](https://github.com/yuanweize/arcae/releases/latest) · [反饋問題](https://github.com/yuanweize/arcae/issues)
 
-![Arcae 中文配對頁面](docs/desktop-zh-CN.png)
+<table><tr><td width="33%"><img src="docs/mobile-zh-TW.png" alt="mobile"></td><td width="33%"><img src="docs/showcase/console-zh-TW.png" alt="console"></td><td width="33%"><img src="docs/showcase/xbox-zh-TW.png" alt="xbox"></td></tr></table>
+
+手機瀏覽器配對 → 選擇主機 → 進入 Xbox 雲端存檔頁面。後兩張為示範資料下的編輯器畫面，未連接個人帳號。 [Screenshots](docs/showcase/README.md)
 
 ## 我該選哪一種？
 
@@ -42,6 +44,8 @@
 
 ![安裝嚮導示例，使用真實終端輸出排版](docs/terminal-zh-TW.png)
 
+如果 GitHub 暫時限制查詢或服務異常，安裝程式會提示並下載已驗證的官方 v1.70.0。驗證失敗仍會停止。安裝完成後可在編輯器內檢查更新。
+
 ## 第二步 · 跟著嚮導設置
 
 以**手機連接家裡的 Windows 電腦**為例：
@@ -54,7 +58,7 @@
 
 ## 第三步 · 打開手機瀏覽器
 
-<p align="center"><img src="docs/mobile-zh-CN.png" width="300" alt="手機配對界面"></p>
+![Arcae](docs/desktop-zh-TW.png)
 
 1. 手機連到同一家庭網路。在 Safari 或 Chrome 位址欄輸入上一步的網址，右上角可以切換語言。
 2. 輸入你設置的配對碼或密碼，點「連接」。首次訪問會啓動 Windows 編輯器，通常要等幾秒。看到主機選擇界面就說明配對成功了。

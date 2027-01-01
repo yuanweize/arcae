@@ -6,6 +6,11 @@
 
 [Limbă · 30](LANGUAGES.md) · [English](README.md) · [简体中文](README.zh-CN.md) · [GitHub Releases](https://github.com/yuanweize/arcae/releases/latest)
 
+<table><tr><th>01 · Asociază dispozitivul</th><th>02 · Save Garage · en</th><th>03 · Xbox · en</th></tr>
+<tr><td width="33%"><img alt="Asociază dispozitivul" src="docs/mobile-ro.png"></td><td width="33%"><img alt="Save Garage" src="docs/showcase/console-en.png"></td><td width="33%"><img alt="Xbox" src="docs/showcase/xbox-en.png"></td></tr></table>
+
+[Arcae · Română → Save Garage 1.70.0 · Demo (en)](docs/showcase/README.md)
+
 ## 1 · Instalare
 
 Închide Save Garage, fă o copie a salvărilor și verifică scriptul. Rulează comanda în PowerShell fără privilegii de administrator.
@@ -38,7 +43,7 @@ Introdu PIN-ul de două ori sau salvează parola generată. Alege pornirea autom
 - Pornești la conectarea în Windows? `y` ✓ / `n` ✗
 - Adaugi reguli de firewall? Este necesară aprobarea administratorului. `y` ✓ / `n` ✗
 
-<table><tr><td width="70%"><img alt="Instalare" src="docs/terminal-en.png"></td><td><img alt="Asociază dispozitivul" src="docs/mobile-en.png"></td></tr></table>
+![Instalare](docs/terminal-ro.png)
 
 ## 4 · Asociază dispozitivul
 

@@ -6,6 +6,11 @@
 
 [Sprache · 30](LANGUAGES.md) · [English](README.md) · [简体中文](README.zh-CN.md) · [GitHub Releases](https://github.com/yuanweize/arcae/releases/latest)
 
+<table><tr><th>01 · Gerät koppeln</th><th>02 · Save Garage · de</th><th>03 · Xbox · de</th></tr>
+<tr><td width="33%"><img alt="Gerät koppeln" src="docs/mobile-de.png"></td><td width="33%"><img alt="Save Garage" src="docs/showcase/console-de.png"></td><td width="33%"><img alt="Xbox" src="docs/showcase/xbox-de.png"></td></tr></table>
+
+[Arcae · Deutsch → Save Garage 1.70.0 · Demo (de)](docs/showcase/README.md)
+
 ## 1 · Installation
 
 Beende Save Garage, sichere deine Spielstände und prüfe das Skript. Führe den Befehl auf dem PC in einer normalen PowerShell aus.
@@ -38,7 +43,7 @@ Gib die PIN zweimal ein oder speichere das erzeugte Passwort. Wähle Autostart u
 - Bei Windows-Anmeldung starten? `y` ✓ / `n` ✗
 - Windows-Firewallregeln hinzufügen? Administratorrechte erforderlich. `y` ✓ / `n` ✗
 
-<table><tr><td width="70%"><img alt="Installation" src="docs/terminal-en.png"></td><td><img alt="Gerät koppeln" src="docs/mobile-en.png"></td></tr></table>
+![Installation](docs/terminal-de.png)
 
 ## 4 · Gerät koppeln
 

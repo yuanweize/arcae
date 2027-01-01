@@ -6,6 +6,11 @@
 
 [Jezik · 30](LANGUAGES.md) · [English](README.md) · [简体中文](README.zh-CN.md) · [GitHub Releases](https://github.com/yuanweize/arcae/releases/latest)
 
+<table><tr><th>01 · Seznani napravo</th><th>02 · Save Garage · en</th><th>03 · Xbox · en</th></tr>
+<tr><td width="33%"><img alt="Seznani napravo" src="docs/mobile-sl.png"></td><td width="33%"><img alt="Save Garage" src="docs/showcase/console-en.png"></td><td width="33%"><img alt="Xbox" src="docs/showcase/xbox-en.png"></td></tr></table>
+
+[Arcae · Slovenščina → Save Garage 1.70.0 · Demo (en)](docs/showcase/README.md)
+
 ## 1 · Namestitev
 
 Zaprite Save Garage, varnostno kopirajte shranjene igre in preverite skript. Zaženite ukaz v navadnem oknu PowerShell.
@@ -38,7 +43,7 @@ Dvakrat vnesite PIN ali shranite ustvarjeno geslo. Izberite samodejni zagon in p
 - Zaženi ob prijavi v Windows? `y` ✓ / `n` ✗
 - Dodaj pravila požarnega zidu? Potrebna je odobritev skrbnika. `y` ✓ / `n` ✗
 
-<table><tr><td width="70%"><img alt="Namestitev" src="docs/terminal-en.png"></td><td><img alt="Seznani napravo" src="docs/mobile-en.png"></td></tr></table>
+![Namestitev](docs/terminal-sl.png)
 
 ## 4 · Seznani napravo
 

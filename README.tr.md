@@ -6,6 +6,11 @@
 
 [Dil · 30](LANGUAGES.md) · [English](README.md) · [简体中文](README.zh-CN.md) · [GitHub Releases](https://github.com/yuanweize/arcae/releases/latest)
 
+<table><tr><th>01 · Cihazı eşleştir</th><th>02 · Save Garage · tr</th><th>03 · Xbox · tr</th></tr>
+<tr><td width="33%"><img alt="Cihazı eşleştir" src="docs/mobile-tr.png"></td><td width="33%"><img alt="Save Garage" src="docs/showcase/console-tr.png"></td><td width="33%"><img alt="Xbox" src="docs/showcase/xbox-tr.png"></td></tr></table>
+
+[Arcae · Türkçe → Save Garage 1.70.0 · Demo (tr)](docs/showcase/README.md)
+
 ## 1 · Kurulum
 
 Save Garage’ı kapatın, kayıtlarınızı yedekleyin ve betiği inceleyin. Komutu normal PowerShell penceresinde çalıştırın.
@@ -38,7 +43,7 @@ PIN’i iki kez yazın veya oluşturulan parolayı saklayın. Otomatik başlatma
 - Windows oturumu açıldığında başlatılsın mı? `y` ✓ / `n` ✗
 - Güvenlik duvarı kuralları eklensin mi? Yönetici izni gerekir. `y` ✓ / `n` ✗
 
-<table><tr><td width="70%"><img alt="Kurulum" src="docs/terminal-en.png"></td><td><img alt="Cihazı eşleştir" src="docs/mobile-en.png"></td></tr></table>
+![Kurulum](docs/terminal-tr.png)
 
 ## 4 · Cihazı eşleştir
 

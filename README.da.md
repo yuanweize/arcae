@@ -6,6 +6,11 @@
 
 [Sprog · 30](LANGUAGES.md) · [English](README.md) · [简体中文](README.zh-CN.md) · [GitHub Releases](https://github.com/yuanweize/arcae/releases/latest)
 
+<table><tr><th>01 · Par enheden</th><th>02 · Save Garage · en</th><th>03 · Xbox · en</th></tr>
+<tr><td width="33%"><img alt="Par enheden" src="docs/mobile-da.png"></td><td width="33%"><img alt="Save Garage" src="docs/showcase/console-en.png"></td><td width="33%"><img alt="Xbox" src="docs/showcase/xbox-en.png"></td></tr></table>
+
+[Arcae · Dansk → Save Garage 1.70.0 · Demo (en)](docs/showcase/README.md)
+
 ## 1 · Installation
 
 Luk Save Garage, sikkerhedskopiér dine gemte spil, og gennemgå scriptet. Kør kommandoen i et normalt PowerShell-vindue.
@@ -38,7 +43,7 @@ Indtast PIN to gange eller gem den genererede adgangskode. Vælg automatisk star
 - Start ved login i Windows? `y` ✓ / `n` ✗
 - Tilføj firewallregler? Kræver administratorgodkendelse. `y` ✓ / `n` ✗
 
-<table><tr><td width="70%"><img alt="Installation" src="docs/terminal-en.png"></td><td><img alt="Par enheden" src="docs/mobile-en.png"></td></tr></table>
+![Installation](docs/terminal-da.png)
 
 ## 4 · Par enheden
 

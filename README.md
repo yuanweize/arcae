@@ -8,7 +8,9 @@
 
 **Trying this for the first time?** For a phone on your home Wi-Fi, choose **2**. For access outside your home, install Tailscale on both devices and choose **3**. Only the Windows computer needs the gateway. Your phone needs a browser. Keep the computer awake.
 
-![Arcae desktop pairing screen](docs/desktop.png)
+<table><tr><td width="33%"><img src="docs/mobile-en.png" alt="mobile"></td><td width="33%"><img src="docs/showcase/console-en.png" alt="console"></td><td width="33%"><img src="docs/showcase/xbox-en.png" alt="xbox"></td></tr></table>
+
+Pair in your browser → choose a console → open Xbox cloud saves. Editor screens use sample state, without a personal account. [Screenshots](docs/showcase/README.md)
 
 ## Install
 
@@ -30,7 +32,7 @@ Open a regular Windows PowerShell console on Windows 10 or 11 x64. Close other S
 
 Arcae provides localized setup and pairing. Save Garage controls its own editor languages. Some system diagnostics may appear in English. No separate Go, Node.js or Python installation is needed for the Windows package.
 
-<table><tr><td width="70%"><img alt="Setup wizard, actual terminal output typeset for readability" src="docs/terminal-en.png"></td><td><img alt="Mobile Chinese pairing screen" src="docs/mobile-zh-CN.png"></td></tr></table>
+![Setup wizard](docs/terminal-en.png)
 
 ## Networking
 
@@ -43,6 +45,8 @@ Arcae provides localized setup and pairing. Save Garage controls its own editor 
 | 5 · Both private networks | Both addresses above | LAN and Tailscale listeners |
 
 Prefer Tailscale for travel. The gateway does not install Tailscale, configure DNS, renew certificates or forward router ports. LAN HTTP is unencrypted. Use a randomly generated secret even on shared private networks. An optional UAC prompt adds firewall rules for the executable and selected scope. Public mode grants full editor access to anyone with the secret. Use only on a dedicated, patched PC with external access controls. Never share a Windows or Xbox session with strangers.
+
+If GitHub limits the release lookup (403/429) or returns a temporary server error, setup prints a warning and downloads the verified official v1.70.0 ZIP. Hash mismatches still stop installation. Existing engines are left in place.
 
 ## Troubleshooting
 

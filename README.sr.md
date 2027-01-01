@@ -6,6 +6,11 @@
 
 [Језик · 30](LANGUAGES.md) · [English](README.md) · [简体中文](README.zh-CN.md) · [GitHub Releases](https://github.com/yuanweize/arcae/releases/latest)
 
+<table><tr><th>01 · Упари уређај</th><th>02 · Save Garage · en</th><th>03 · Xbox · en</th></tr>
+<tr><td width="33%"><img alt="Упари уређај" src="docs/mobile-sr.png"></td><td width="33%"><img alt="Save Garage" src="docs/showcase/console-en.png"></td><td width="33%"><img alt="Xbox" src="docs/showcase/xbox-en.png"></td></tr></table>
+
+[Arcae · Српски → Save Garage 1.70.0 · Demo (en)](docs/showcase/README.md)
+
 ## 1 · Инсталација
 
 Затворите Save Garage, направите резервну копију сачуваних игара и проверите скрипту. Покрените команду у обичном PowerShell прозору.
@@ -38,7 +43,7 @@
 - Покренути при пријави у Windows? `y` ✓ / `n` ✗
 - Додати правила заштитног зида? Потребна је дозвола администратора. `y` ✓ / `n` ✗
 
-<table><tr><td width="70%"><img alt="Инсталација" src="docs/terminal-en.png"></td><td><img alt="Упари уређај" src="docs/mobile-en.png"></td></tr></table>
+![Инсталација](docs/terminal-sr.png)
 
 ## 4 · Упари уређај
 

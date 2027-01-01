@@ -6,6 +6,11 @@
 
 [Idioma · 30](LANGUAGES.md) · [English](README.md) · [简体中文](README.zh-CN.md) · [GitHub Releases](https://github.com/yuanweize/arcae/releases/latest)
 
+<table><tr><th>01 · Emparelhar dispositivo</th><th>02 · Save Garage · pt-BR</th><th>03 · Xbox · pt-BR</th></tr>
+<tr><td width="33%"><img alt="Emparelhar dispositivo" src="docs/mobile-pt.png"></td><td width="33%"><img alt="Save Garage" src="docs/showcase/console-pt-BR.png"></td><td width="33%"><img alt="Xbox" src="docs/showcase/xbox-pt-BR.png"></td></tr></table>
+
+[Arcae · Português → Save Garage 1.70.0 · Demo (pt-BR)](docs/showcase/README.md)
+
 ## 1 · Instalação
 
 Feche o Save Garage, faça uma cópia dos jogos guardados e reveja o script. Execute o comando numa janela normal do PowerShell.
@@ -38,7 +43,7 @@ Introduza o PIN duas vezes ou guarde a palavra-passe gerada. Escolha se pretende
 - Iniciar ao entrar no Windows? `y` ✓ / `n` ✗
 - Adicionar regras à firewall do Windows? Requer autorização do administrador. `y` ✓ / `n` ✗
 
-<table><tr><td width="70%"><img alt="Instalação" src="docs/terminal-en.png"></td><td><img alt="Emparelhar dispositivo" src="docs/mobile-en.png"></td></tr></table>
+![Instalação](docs/terminal-pt.png)
 
 ## 4 · Emparelhar dispositivo
 

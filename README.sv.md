@@ -6,6 +6,11 @@
 
 [Språk · 30](LANGUAGES.md) · [English](README.md) · [简体中文](README.zh-CN.md) · [GitHub Releases](https://github.com/yuanweize/arcae/releases/latest)
 
+<table><tr><th>01 · Parkoppla enheten</th><th>02 · Save Garage · en</th><th>03 · Xbox · en</th></tr>
+<tr><td width="33%"><img alt="Parkoppla enheten" src="docs/mobile-sv.png"></td><td width="33%"><img alt="Save Garage" src="docs/showcase/console-en.png"></td><td width="33%"><img alt="Xbox" src="docs/showcase/xbox-en.png"></td></tr></table>
+
+[Arcae · Svenska → Save Garage 1.70.0 · Demo (en)](docs/showcase/README.md)
+
 ## 1 · Installation
 
 Stäng Save Garage, säkerhetskopiera sparfilerna och granska skriptet. Kör kommandot i ett vanligt PowerShell-fönster.
@@ -38,7 +43,7 @@ Ange PIN två gånger eller spara det skapade lösenordet. Välj automatisk star
 - Starta vid inloggning i Windows? `y` ✓ / `n` ✗
 - Lägg till brandväggsregler? Kräver administratörsgodkännande. `y` ✓ / `n` ✗
 
-<table><tr><td width="70%"><img alt="Installation" src="docs/terminal-en.png"></td><td><img alt="Parkoppla enheten" src="docs/mobile-en.png"></td></tr></table>
+![Installation](docs/terminal-sv.png)
 
 ## 4 · Parkoppla enheten
 

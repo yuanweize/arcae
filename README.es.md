@@ -6,6 +6,11 @@
 
 [Idioma · 30](LANGUAGES.md) · [English](README.md) · [简体中文](README.zh-CN.md) · [GitHub Releases](https://github.com/yuanweize/arcae/releases/latest)
 
+<table><tr><th>01 · Vincular dispositivo</th><th>02 · Save Garage · es</th><th>03 · Xbox · es</th></tr>
+<tr><td width="33%"><img alt="Vincular dispositivo" src="docs/mobile-es.png"></td><td width="33%"><img alt="Save Garage" src="docs/showcase/console-es.png"></td><td width="33%"><img alt="Xbox" src="docs/showcase/xbox-es.png"></td></tr></table>
+
+[Arcae · Español → Save Garage 1.70.0 · Demo (es)](docs/showcase/README.md)
+
 ## 1 · Instalación
 
 Cierra Save Garage, haz una copia de las partidas y revisa el script. Ejecuta el comando en PowerShell sin permisos de administrador.
@@ -38,7 +43,7 @@ Introduce dos veces el PIN o guarda la contraseña generada. Elige si quieres el
 - ¿Iniciar al entrar en Windows? `y` ✓ / `n` ✗
 - ¿Añadir reglas al cortafuegos de Windows? Requiere permiso de administrador. `y` ✓ / `n` ✗
 
-<table><tr><td width="70%"><img alt="Instalación" src="docs/terminal-en.png"></td><td><img alt="Vincular dispositivo" src="docs/mobile-en.png"></td></tr></table>
+![Instalación](docs/terminal-es.png)
 
 ## 4 · Vincular dispositivo
 

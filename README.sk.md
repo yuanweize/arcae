@@ -6,6 +6,11 @@
 
 [Jazyk · 30](LANGUAGES.md) · [English](README.md) · [简体中文](README.zh-CN.md) · [GitHub Releases](https://github.com/yuanweize/arcae/releases/latest)
 
+<table><tr><th>01 · Spárovať zariadenie</th><th>02 · Save Garage · en</th><th>03 · Xbox · en</th></tr>
+<tr><td width="33%"><img alt="Spárovať zariadenie" src="docs/mobile-sk.png"></td><td width="33%"><img alt="Save Garage" src="docs/showcase/console-en.png"></td><td width="33%"><img alt="Xbox" src="docs/showcase/xbox-en.png"></td></tr></table>
+
+[Arcae · Slovenčina → Save Garage 1.70.0 · Demo (en)](docs/showcase/README.md)
+
 ## 1 · Inštalácia
 
 Zatvorte Save Garage, zálohujte uložené hry a skontrolujte skript. Príkaz spustite v bežnom okne PowerShell.
@@ -38,7 +43,7 @@ Zadajte PIN dvakrát alebo uložte vytvorené heslo. Vyberte automatický štart
 - Spustiť po prihlásení do Windows? `y` ✓ / `n` ✗
 - Pridať pravidlá brány firewall? Vyžaduje sa súhlas správcu. `y` ✓ / `n` ✗
 
-<table><tr><td width="70%"><img alt="Inštalácia" src="docs/terminal-en.png"></td><td><img alt="Spárovať zariadenie" src="docs/mobile-en.png"></td></tr></table>
+![Inštalácia](docs/terminal-sk.png)
 
 ## 4 · Spárovať zariadenie
 

@@ -6,6 +6,11 @@
 
 [Lingua · 30](LANGUAGES.md) · [English](README.md) · [简体中文](README.zh-CN.md) · [GitHub Releases](https://github.com/yuanweize/arcae/releases/latest)
 
+<table><tr><th>01 · Associa dispositivo</th><th>02 · Save Garage · it</th><th>03 · Xbox · it</th></tr>
+<tr><td width="33%"><img alt="Associa dispositivo" src="docs/mobile-it.png"></td><td width="33%"><img alt="Save Garage" src="docs/showcase/console-it.png"></td><td width="33%"><img alt="Xbox" src="docs/showcase/xbox-it.png"></td></tr></table>
+
+[Arcae · Italiano → Save Garage 1.70.0 · Demo (it)](docs/showcase/README.md)
+
 ## 1 · Installazione
 
 Chiudi Save Garage, salva una copia dei salvataggi e controlla lo script. Esegui il comando sul PC in PowerShell senza privilegi elevati.
@@ -38,7 +43,7 @@ Digita due volte il PIN o conserva la password generata. Scegli se attivare avvi
 - Avviare all’accesso a Windows? `y` ✓ / `n` ✗
 - Aggiungere regole a Windows Firewall? Serve l’autorizzazione di un amministratore. `y` ✓ / `n` ✗
 
-<table><tr><td width="70%"><img alt="Installazione" src="docs/terminal-en.png"></td><td><img alt="Associa dispositivo" src="docs/mobile-en.png"></td></tr></table>
+![Installazione](docs/terminal-it.png)
 
 ## 4 · Associa dispositivo
 

@@ -6,6 +6,11 @@
 
 [Nyelv · 30](LANGUAGES.md) · [English](README.md) · [简体中文](README.zh-CN.md) · [GitHub Releases](https://github.com/yuanweize/arcae/releases/latest)
 
+<table><tr><th>01 · Eszköz párosítása</th><th>02 · Save Garage · hu</th><th>03 · Xbox · hu</th></tr>
+<tr><td width="33%"><img alt="Eszköz párosítása" src="docs/mobile-hu.png"></td><td width="33%"><img alt="Save Garage" src="docs/showcase/console-hu.png"></td><td width="33%"><img alt="Xbox" src="docs/showcase/xbox-hu.png"></td></tr></table>
+
+[Arcae · Magyar → Save Garage 1.70.0 · Demo (hu)](docs/showcase/README.md)
+
 ## 1 · Telepítés
 
 Zárd be a Save Garage alkalmazást, készíts biztonsági másolatot a mentésekről és ellenőrizd a szkriptet. Futtasd a parancsot normál PowerShell-ablakban.
@@ -38,7 +43,7 @@ Otthon válaszd a 2-es módot és az aktív hálózati kártya számát. Útköz
 - Indítás Windows-bejelentkezéskor? `y` ✓ / `n` ✗
 - Tűzfalszabályok hozzáadása? Rendszergazdai jóváhagyás szükséges. `y` ✓ / `n` ✗
 
-<table><tr><td width="70%"><img alt="Telepítés" src="docs/terminal-en.png"></td><td><img alt="Eszköz párosítása" src="docs/mobile-en.png"></td></tr></table>
+![Telepítés](docs/terminal-hu.png)
 
 ## 4 · Eszköz párosítása
 

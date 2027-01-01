@@ -6,6 +6,11 @@
 
 [Jazyk · 30](../LANGUAGES.md) · [English](../README.md) · [简体中文](../README.zh-CN.md) · [GitHub Releases](https://github.com/yuanweize/arcae/releases/latest)
 
+<table><tr><th>01 · Spárovat zařízení</th><th>02 · Save Garage · cs</th><th>03 · Xbox · cs</th></tr>
+<tr><td width="33%"><img alt="Spárovat zařízení" src="../docs/mobile-cs.png"></td><td width="33%"><img alt="Save Garage" src="../docs/showcase/console-cs.png"></td><td width="33%"><img alt="Xbox" src="../docs/showcase/xbox-cs.png"></td></tr></table>
+
+[Arcae · Čeština → Save Garage 1.70.0 · Demo (cs)](../docs/showcase/README.md) Český překlad editoru je zatím návrh pro původní projekt.
+
 ## 1 · Instalace
 
 Ukončete Save Garage, zálohujte hry a zkontrolujte skript. Příkaz spusťte na PC v běžném PowerShellu.
@@ -38,7 +43,7 @@ Zadejte vlastní PIN dvakrát nebo vygenerujte heslo a uložte si ho. Potvrďte 
 - Spouštět po přihlášení do Windows? `y` ✓ / `n` ✗
 - Přidat pravidla brány firewall? Je nutné schválení správce. `y` ✓ / `n` ✗
 
-<table><tr><td width="70%"><img alt="Instalace" src="../docs/terminal-cs.png"></td><td><img alt="Spárovat zařízení" src="../docs/mobile-cs.png"></td></tr></table>
+![Instalace](../docs/terminal-cs.png)
 
 ## 4 · Spárovat zařízení
 

@@ -6,6 +6,11 @@
 
 [Langue · 30](LANGUAGES.md) · [English](README.md) · [简体中文](README.zh-CN.md) · [GitHub Releases](https://github.com/yuanweize/arcae/releases/latest)
 
+<table><tr><th>01 · Associer cet appareil</th><th>02 · Save Garage · fr</th><th>03 · Xbox · fr</th></tr>
+<tr><td width="33%"><img alt="Associer cet appareil" src="docs/mobile-fr.png"></td><td width="33%"><img alt="Save Garage" src="docs/showcase/console-fr.png"></td><td width="33%"><img alt="Xbox" src="docs/showcase/xbox-fr.png"></td></tr></table>
+
+[Arcae · Français → Save Garage 1.70.0 · Demo (fr)](docs/showcase/README.md)
+
 ## 1 · Installation
 
 Fermez Save Garage, sauvegardez vos parties et vérifiez le script. Lancez la commande sur le PC dans PowerShell sans élévation.
@@ -38,7 +43,7 @@ Saisissez deux fois votre code ou conservez le mot de passe généré. Choisisse
 - Démarrer à l’ouverture de session Windows ? `y` ✓ / `n` ✗
 - Ajouter des règles au pare-feu Windows ? Autorisation administrateur requise. `y` ✓ / `n` ✗
 
-<table><tr><td width="70%"><img alt="Installation" src="docs/terminal-en.png"></td><td><img alt="Associer cet appareil" src="docs/mobile-en.png"></td></tr></table>
+![Installation](docs/terminal-fr.png)
 
 ## 4 · Associer cet appareil
 

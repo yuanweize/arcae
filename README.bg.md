@@ -6,6 +6,11 @@
 
 [Език · 30](LANGUAGES.md) · [English](README.md) · [简体中文](README.zh-CN.md) · [GitHub Releases](https://github.com/yuanweize/arcae/releases/latest)
 
+<table><tr><th>01 · Сдвояване на устройство</th><th>02 · Save Garage · en</th><th>03 · Xbox · en</th></tr>
+<tr><td width="33%"><img alt="Сдвояване на устройство" src="docs/mobile-bg.png"></td><td width="33%"><img alt="Save Garage" src="docs/showcase/console-en.png"></td><td width="33%"><img alt="Xbox" src="docs/showcase/xbox-en.png"></td></tr></table>
+
+[Arcae · Български → Save Garage 1.70.0 · Demo (en)](docs/showcase/README.md)
+
 ## 1 · Инсталиране
 
 Затворете Save Garage, архивирайте записите и проверете скрипта. Изпълнете командата в обикновен PowerShell.
@@ -38,7 +43,7 @@
 - Старт при влизане в Windows? `y` ✓ / `n` ✗
 - Добавяне на правила за защитната стена? Изисква администратор. `y` ✓ / `n` ✗
 
-<table><tr><td width="70%"><img alt="Инсталиране" src="docs/terminal-en.png"></td><td><img alt="Сдвояване на устройство" src="docs/mobile-en.png"></td></tr></table>
+![Инсталиране](docs/terminal-bg.png)
 
 ## 4 · Сдвояване на устройство
 

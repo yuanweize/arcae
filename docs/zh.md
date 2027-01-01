@@ -6,7 +6,9 @@
 
 [English](../README.md) · [繁體中文](../README.zh-TW.md) · [全部语言](../LANGUAGES.md) · [下载与校验](https://github.com/yuanweize/arcae/releases/latest) · [反馈问题](https://github.com/yuanweize/arcae/issues)
 
-![Arcae 中文配对页面](../docs/desktop-zh-CN.png)
+<table><tr><td width="33%"><img src="../docs/mobile-zh-CN.png" alt="mobile"></td><td width="33%"><img src="../docs/showcase/console-zh-CN.png" alt="console"></td><td width="33%"><img src="../docs/showcase/xbox-zh-CN.png" alt="xbox"></td></tr></table>
+
+手机浏览器配对 → 选择主机 → 进入 Xbox 云存档页面。后两张是演示数据下的编辑器实拍，未连接个人账号。 [Screenshots](../docs/showcase/README.md)
 
 ## 我该选哪一种？
 
@@ -42,6 +44,8 @@
 
 ![安装向导示例，使用真实终端输出排版](../docs/terminal-zh-CN.png)
 
+如果 GitHub 暂时限流或服务异常，安装器会提示并下载已验证的官方 v1.70.0。校验不通过仍会停止。安装完成后可在编辑器内检查更新。
+
 ## 第二步 · 跟着向导设置
 
 以**手机连接家里的 Windows 电脑**为例：
@@ -54,7 +58,7 @@
 
 ## 第三步 · 打开手机浏览器
 
-<p align="center"><img src="../docs/mobile-zh-CN.png" width="300" alt="手机配对界面"></p>
+![Arcae](../docs/desktop-zh-CN.png)
 
 1. 手机连到同一家庭网络。在 Safari 或 Chrome 地址栏输入上一步的网址，右上角可以切换语言。
 2. 输入你设置的配对码或口令，点「连接」。首次访问会启动 Windows 编辑器，通常要等几秒。看到主机选择界面就说明配对成功了。

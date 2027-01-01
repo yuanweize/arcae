@@ -6,6 +6,11 @@
 
 [Taal · 30](LANGUAGES.md) · [English](README.md) · [简体中文](README.zh-CN.md) · [GitHub Releases](https://github.com/yuanweize/arcae/releases/latest)
 
+<table><tr><th>01 · Apparaat koppelen</th><th>02 · Save Garage · nl</th><th>03 · Xbox · nl</th></tr>
+<tr><td width="33%"><img alt="Apparaat koppelen" src="docs/mobile-nl.png"></td><td width="33%"><img alt="Save Garage" src="docs/showcase/console-nl.png"></td><td width="33%"><img alt="Xbox" src="docs/showcase/xbox-nl.png"></td></tr></table>
+
+[Arcae · Nederlands → Save Garage 1.70.0 · Demo (nl)](docs/showcase/README.md)
+
 ## 1 · Installatie
 
 Sluit Save Garage, maak een reservekopie van je spelgegevens en controleer het script. Voer de opdracht uit in een normaal PowerShell-venster.
@@ -38,7 +43,7 @@ Voer de pincode tweemaal in of bewaar het gegenereerde wachtwoord. Kies of je au
 - Starten bij aanmelding bij Windows? `y` ✓ / `n` ✗
 - Windows Firewall-regels toevoegen? Beheerdersrechten vereist. `y` ✓ / `n` ✗
 
-<table><tr><td width="70%"><img alt="Installatie" src="docs/terminal-en.png"></td><td><img alt="Apparaat koppelen" src="docs/mobile-en.png"></td></tr></table>
+![Installatie](docs/terminal-nl.png)
 
 ## 4 · Apparaat koppelen
 

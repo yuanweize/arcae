@@ -6,6 +6,11 @@
 
 [Język · 30](LANGUAGES.md) · [English](README.md) · [简体中文](README.zh-CN.md) · [GitHub Releases](https://github.com/yuanweize/arcae/releases/latest)
 
+<table><tr><th>01 · Sparuj urządzenie</th><th>02 · Save Garage · pl</th><th>03 · Xbox · pl</th></tr>
+<tr><td width="33%"><img alt="Sparuj urządzenie" src="docs/mobile-pl.png"></td><td width="33%"><img alt="Save Garage" src="docs/showcase/console-pl.png"></td><td width="33%"><img alt="Xbox" src="docs/showcase/xbox-pl.png"></td></tr></table>
+
+[Arcae · Polski → Save Garage 1.70.0 · Demo (pl)](docs/showcase/README.md)
+
 ## 1 · Instalacja
 
 Zamknij Save Garage, wykonaj kopię zapisów gry i sprawdź skrypt. Uruchom polecenie w zwykłym oknie PowerShell na komputerze.
@@ -38,7 +43,7 @@ Wpisz PIN dwa razy lub zachowaj wygenerowane hasło. Zdecyduj o autostarcie i re
 - Uruchamiać po zalogowaniu do Windows? `y` ✓ / `n` ✗
 - Dodać reguły zapory Windows? Wymagana zgoda administratora. `y` ✓ / `n` ✗
 
-<table><tr><td width="70%"><img alt="Instalacja" src="docs/terminal-en.png"></td><td><img alt="Sparuj urządzenie" src="docs/mobile-en.png"></td></tr></table>
+![Instalacja](docs/terminal-pl.png)
 
 ## 4 · Sparuj urządzenie
 

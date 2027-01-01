@@ -6,6 +6,11 @@
 
 [Мова · 30](LANGUAGES.md) · [English](README.md) · [简体中文](README.zh-CN.md) · [GitHub Releases](https://github.com/yuanweize/arcae/releases/latest)
 
+<table><tr><th>01 · Підключити пристрій</th><th>02 · Save Garage · en</th><th>03 · Xbox · en</th></tr>
+<tr><td width="33%"><img alt="Підключити пристрій" src="docs/mobile-uk.png"></td><td width="33%"><img alt="Save Garage" src="docs/showcase/console-en.png"></td><td width="33%"><img alt="Xbox" src="docs/showcase/xbox-en.png"></td></tr></table>
+
+[Arcae · Українська → Save Garage 1.70.0 · Demo (en)](docs/showcase/README.md)
+
 ## 1 · Встановлення
 
 Закрийте Save Garage, створіть резервну копію збережень і перевірте скрипт. Виконайте команду у звичайному вікні PowerShell на ПК.
@@ -38,7 +43,7 @@
 - Запускати під час входу у Windows? `y` ✓ / `n` ✗
 - Додати правила брандмауера Windows? Потрібна згода адміністратора. `y` ✓ / `n` ✗
 
-<table><tr><td width="70%"><img alt="Встановлення" src="docs/terminal-en.png"></td><td><img alt="Підключити пристрій" src="docs/mobile-en.png"></td></tr></table>
+![Встановлення](docs/terminal-uk.png)
 
 ## 4 · Підключити пристрій
 

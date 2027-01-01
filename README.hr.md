@@ -6,6 +6,11 @@
 
 [Jezik · 30](LANGUAGES.md) · [English](README.md) · [简体中文](README.zh-CN.md) · [GitHub Releases](https://github.com/yuanweize/arcae/releases/latest)
 
+<table><tr><th>01 · Upari uređaj</th><th>02 · Save Garage · en</th><th>03 · Xbox · en</th></tr>
+<tr><td width="33%"><img alt="Upari uređaj" src="docs/mobile-hr.png"></td><td width="33%"><img alt="Save Garage" src="docs/showcase/console-en.png"></td><td width="33%"><img alt="Xbox" src="docs/showcase/xbox-en.png"></td></tr></table>
+
+[Arcae · Hrvatski → Save Garage 1.70.0 · Demo (en)](docs/showcase/README.md)
+
 ## 1 · Instalacija
 
 Zatvorite Save Garage, sigurnosno kopirajte spremljene igre i pregledajte skriptu. Pokrenite naredbu u običnom PowerShellu.
@@ -38,7 +43,7 @@ Unesite PIN dvaput ili spremite generiranu lozinku. Odaberite automatsko pokreta
 - Pokrenuti pri prijavi u Windows? `y` ✓ / `n` ✗
 - Dodati pravila vatrozida? Potrebna je dozvola administratora. `y` ✓ / `n` ✗
 
-<table><tr><td width="70%"><img alt="Instalacija" src="docs/terminal-en.png"></td><td><img alt="Upari uređaj" src="docs/mobile-en.png"></td></tr></table>
+![Instalacija](docs/terminal-hr.png)
 
 ## 4 · Upari uređaj
 

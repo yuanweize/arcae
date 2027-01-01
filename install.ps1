@@ -20,6 +20,7 @@ $catalog = @'
     "firewall": "\u6dfb\u52a0 Windows \u9632\u706b\u5899\u89c4\u5219\uff1f\u9700\u8981\u7ba1\u7406\u5458\u786e\u8ba4\u3002",
     "open": "\u6253\u5f00",
     "manual": "\u624b\u52a8\u542f\u52a8",
+    "e12": "GitHub \u63a5\u53e3\u6682\u65f6\u4e0d\u53ef\u7528\uff0c\u6539\u7528\u5df2\u6821\u9a8c\u7684\u5b98\u65b9\u7248 Save Garage v1.70.0\u3002",
     "e0": "\u9700\u8981 Windows 10 \u6216 11 x64\u3002",
     "e1": "\u8bf7\u4f7f\u7528\u5b8c\u6574\u5b89\u88c5\u8def\u5f84\u3002",
     "e2": "\u7f3a\u5c11\u6709\u6548\u7684 SHA-256 \u6821\u9a8c\u503c\uff0c\u5df2\u505c\u6b62\u4e0b\u8f7d\u3002",
@@ -40,6 +41,7 @@ $catalog = @'
     "firewall": "\u65b0\u589e Windows \u9632\u706b\u7246\u898f\u5247\uff1f\u9700\u8981\u7cfb\u7d71\u7ba1\u7406\u54e1\u78ba\u8a8d\u3002",
     "open": "\u958b\u555f",
     "manual": "\u624b\u52d5\u555f\u52d5",
+    "e12": "GitHub \u66ab\u6642\u7121\u6cd5\u67e5\u8a62\uff0c\u6539\u7528\u5df2\u9a57\u8b49\u7684\u5b98\u65b9\u7248 Save Garage v1.70.0\u3002",
     "e0": "\u9700\u8981 Windows 10 \u6216 11 x64\u3002",
     "e1": "\u8acb\u4f7f\u7528\u5b8c\u6574\u5b89\u88dd\u8def\u5f91\u3002",
     "e2": "\u7f3a\u5c11\u6709\u6548\u7684 SHA-256 \u6821\u9a57\u503c\u3002",
@@ -308,7 +310,7 @@ if ($env:OS -ne 'Windows_NT' -or ![Environment]::Is64BitOperatingSystem) { throw
 if (-not [IO.Path]::IsPathRooted($Root)) { throw (Message e1 'Use an absolute installation path') }
 [Net.ServicePointManager]::SecurityProtocol = [Net.SecurityProtocolType]::Tls12
 $ProgressPreference = 'SilentlyContinue'
-$version = 'v0.2.0'
+$version = 'v0.2.1'
 $expected = '8bd191b4b0778d623c44580659a9773d7c91d3f2e0663a167f181155517a6178'
 New-Item -ItemType Directory -Force -Path $Root | Out-Null
 $Root = (Get-Item -LiteralPath $Root).FullName
@@ -331,9 +333,21 @@ Receive-CheckedFile "https://github.com/yuanweize/arcae/releases/download/$versi
 $app = Join-Path $Root 'engine\SaveGarage\app'
 if (!(Test-Path "$app\engine\main.py") -or !(Test-Path "$app\python\python.exe")) {
     if (Test-Path "$Root\engine") { throw (Message e4 'Incomplete installation. Preserve and rename the engine directory first.') }
-    $release = Invoke-RestMethod 'https://api.github.com/repos/NotHGM/save-garage/releases/latest'
+    try {
+        $release = Invoke-RestMethod 'https://api.github.com/repos/NotHGM/save-garage/releases/latest' -TimeoutSec 20 -ErrorAction Stop
+    } catch {
+        $status = [int]$_.Exception.Response.StatusCode
+        if ($status -notin @(403,429,500,502,503,504)) { throw }
+        Write-Warning (Message e12 'GitHub API unavailable. Using the verified official Save Garage v1.70.0 archive.')
+        $release = [pscustomobject]@{assets=@([pscustomobject]@{
+            name='SaveGarage-1.70.0-windows-x64.zip'
+            browser_download_url='https://github.com/NotHGM/save-garage/releases/download/v1.70.0/SaveGarage-1.70.0-windows-x64.zip'
+            digest='sha256:30f343221b695fbf676b62ca8dff2637530105797ea67db0b10d7cbc3a6692bf'
+        })}
+    }
     $asset = @($release.assets | Where-Object { $_.name -match '^SaveGarage-[0-9.]+-windows-x64\.zip$' })
     if ($asset.Count -ne 1 -or $asset[0].browser_download_url -notlike 'https://github.com/NotHGM/save-garage/releases/download/*') { throw (Message e5 'Unknown upstream package') }
+    Write-Host "Save Garage | $($asset[0].name)"
     $zip = Join-Path $Root $asset[0].name
     Receive-CheckedFile $asset[0].browser_download_url $zip ($asset[0].digest -replace '^sha256:','')
     $stage = Join-Path $Root ([guid]::NewGuid().ToString())

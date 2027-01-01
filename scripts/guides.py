@@ -17,7 +17,10 @@ for code,t in all_lang.items():
 (ROOT/'LANGUAGES.md').write_bytes(('\n'.join(index)+'\n').encode())
 for code,(before,network,secret,connect,helptext,remove) in guides.items():
     t=all_lang[code]
-    shot='cs' if code=='cs' else 'en'
+    shot=code
+    screen='pt-BR' if code=='pt' else code
+    if not (ROOT/f'docs/showcase/console-{screen}.png').exists():screen='en'
+    note=' Český překlad editoru je zatím návrh pro původní projekt.' if code=='cs' else ''
     body=f"""<img src="web/arcae.svg" width="64" alt="Arcae">
 
 # Arcae · {t[0]}
@@ -25,6 +28,11 @@ for code,(before,network,secret,connect,helptext,remove) in guides.items():
 **{t[2]}** Windows 10 / 11 x64 · Save Garage
 
 [{t[28]} · 30](LANGUAGES.md) · [English](README.md) · [简体中文](README.zh-CN.md) · [GitHub Releases](https://github.com/yuanweize/arcae/releases/latest)
+
+<table><tr><th>01 · {t[1]}</th><th>02 · Save Garage · {screen}</th><th>03 · Xbox · {screen}</th></tr>
+<tr><td width="33%"><img alt="{t[1]}" src="docs/mobile-{shot}.png"></td><td width="33%"><img alt="Save Garage" src="docs/showcase/console-{screen}.png"></td><td width="33%"><img alt="Xbox" src="docs/showcase/xbox-{screen}.png"></td></tr></table>
+
+[Arcae · {t[0]} → Save Garage 1.70.0 · Demo ({screen})](docs/showcase/README.md){note}
 
 ## 1 · {t[19]}
 
@@ -58,7 +66,7 @@ for code,(before,network,secret,connect,helptext,remove) in guides.items():
 - {t[15]} `y` ✓ / `n` ✗
 - {t[18]} `y` ✓ / `n` ✗
 
-<table><tr><td width="70%"><img alt="{t[19]}" src="docs/terminal-{shot}.png"></td><td><img alt="{t[1]}" src="docs/mobile-{shot}.png"></td></tr></table>
+![{t[19]}](docs/terminal-{shot}.png)
 
 ## 4 · {t[1]}
 
