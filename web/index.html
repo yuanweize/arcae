@@ -8,20 +8,44 @@ main{width:min(418px,100%);min-width:0}article{border:1px solid #ffffff24;backgr
 header{height:156px;position:relative;background:linear-gradient(158deg,#443371,#b34977 55%,#ffae72);isolation:isolate;overflow:hidden;display:flex;align-items:end;gap:12px;padding:20px 26px;font-size:26px;font-weight:720;letter-spacing:-1px}
 header:before{content:"";position:absolute;right:11%;bottom:-23px;background:linear-gradient(#fff0a9,#ff715f);height:132px;width:132px;border-radius:50%;mask-image:linear-gradient(black 39%,transparent 39% 41%,black 41% 48%,transparent 48% 51%,black 51% 58%,transparent 58% 62%,black 62% 69%,transparent 69% 74%,black 74%);z-index:-2}
 header:after{content:"";position:absolute;inset:30px 0 0;background:linear-gradient(165deg,#452341,#181721 68%);clip-path:polygon(0 13%,28% 42%,42% 34%,72% 75%,100% 42%,100% 100%,0 100%);z-index:-1}
-img{width:46px;height:46px}select{position:absolute;top:15px;right:15px;border:1px solid #fff4;background:#191724dd;border-radius:10px;padding:6px;color:white}
+img{width:46px;height:46px}select{max-width:48%;position:absolute;top:15px;right:15px;border:1px solid #fff4;background:#191724dd;border-radius:10px;padding:6px;color:white}
 form{padding:10px 28px 28px}h1{font-size:25px;line-height:1.2;letter-spacing:-.7px;margin:6px 0}p{color:#bab6cb;margin:8px 0 22px}label{font-weight:550;font-size:14px}
 .field{background:#0d0c14;border:1px solid #444052;border-radius:13px;display:flex;margin-top:8px;padding:0 5px 0 14px}.field:focus-within{border-color:#ff9677;box-shadow:0 0 0 3px #ff96771a}
-input,button{background:none;border:0;color:inherit;font:inherit}input{flex:1;min-width:0;height:52px;font-size:18px;outline:none}button{cursor:pointer;padding:0 12px;font-size:14px}button:hover{filter:brightness(1.12)}
-button[type=submit]{margin-top:16px;background:linear-gradient(105deg,#ff608e,#ffb077);color:#271021;width:100%;border-radius:13px;height:52px;font-size:16px;font-weight:700}
-footer{margin-top:20px;color:#aca7bf;text-align:center;font-size:12px;line-height:1.8}a{color:#cec9df}#msg{color:#ff95ae;margin-top:8px;font-size:14px}#msg:empty{display:none}
+input,button{background:none;border:0;color:inherit;font:inherit}input{flex:1;min-width:0;height:52px;font-size:18px;outline:none}button{overflow-wrap:anywhere;cursor:pointer;padding:0 12px;font-size:14px}button:hover{filter:brightness(1.12)}
+button[type=submit]{min-height:52px;margin-top:16px;background:linear-gradient(105deg,#ff608e,#ffb077);color:#271021;width:100%;border-radius:13px;height:auto;font-size:16px;font-weight:700}
+footer{overflow-wrap:anywhere;margin-top:20px;color:#aca7bf;text-align:center;font-size:12px;line-height:1.8}a{color:#cec9df}#msg{color:#ff95ae;margin-top:8px;font-size:14px}#msg:empty{display:none}
 @media(max-height:550px){header{height:92px}form{padding:8px 20px 18px}}
 </style></head>
 <body><main><article><header><img src="/arcae.svg" alt="">Arcae<select aria-label="Language"><option value="en">English</option><option value="zh">中文</option><option value="cs">Čeština</option></select></header>
 <form action="/pair" method="post"><h1>Pair this device</h1><p>Connect to your Windows editor.</p><label for="pin">PIN or passphrase</label><div class="field"><input name="pin" id="pin" type="password" maxlength="128" required autocomplete="current-password"><button type="button">Show</button></div><div role="alert" id="msg"></div><button type="submit">Connect →</button></form></article>
-<footer>Arcae · Unofficial modified version<br>Based on Save Garage by NotHGM (<a href="https://github.com/NotHGM/save-garage">https://github.com/NotHGM/save-garage</a>)<br><a href="https://savegarage.dev/support">Support upstream</a> · <a href="https://github.com/yuanweize/arcae">Source</a></footer></main>
+<footer>Arcae · <span id="notice"></span><br>Based on Save Garage by NotHGM (<a href="https://github.com/NotHGM/save-garage">https://github.com/NotHGM/save-garage</a>)<br><a href="https://savegarage.dev/support"><span id="support"></span></a> · <a href="https://github.com/yuanweize/arcae"><span id="src"></span></a></footer></main>
 <script>
 const $=s=>document.querySelector(s),l=$('select'),p=$('input'),b=$('button'),err='{{error}}'
-const words={en:['Pair this device','Connect to your Windows editor.','PIN or passphrase','Show','Hide','Connect →','Incorrect secret. Try again.','Too many attempts. Try again later.','Connecting…'],zh:['配对此设备','连接 Windows 上的存档编辑器。','配对码或口令','显示','隐藏','连接 →','配对码或口令错误，请重试。','尝试次数过多，请稍后再试。','正在连接…'],cs:['Spárovat zařízení','Připojte se k editoru ve Windows.','PIN nebo heslo','Zobrazit','Skrýt','Připojit →','Nesprávný PIN nebo heslo.','Příliš mnoho pokusů. Zkuste to později.','Připojování…']}
-let t;function draw(){t=words[l.value]||words.en;document.documentElement.lang=l.value;['h1','p','label'].forEach((s,i)=>$(s).textContent=t[i]);b.textContent=t[p.type==='password'?3:4];$('button[type=submit]').textContent=t[5];$('#msg').textContent=err==='wrong'?t[6]:err==='busy'?t[7]:''}
-l.value=localStorage.getItem('arcaeLang')||(['zh','cs'].includes(navigator.language.slice(0,2))?navigator.language.slice(0,2):'en');l.onchange=()=>{draw();localStorage.setItem('arcaeLang',l.value)};b.onclick=()=>{p.type=p.type==='password'?'text':'password';draw();p.focus()};$('form').onsubmit=()=>{$('button[type=submit]').textContent=t[8]};window.onpageshow=draw;draw()
+const words={{catalog}},fallback='{{lang}}'
+function match(locale){
+ const code=locale.toLowerCase()
+ if(code.startsWith('zh'))return /tw|hk|mo|hant/.test(code)?'zh-TW':'zh-CN'
+ const id=code.split('-')[0]
+ if(id==='no'||id==='nn')return 'nb'
+ return Object.hasOwn(words,id)?id:null
+}
+l.replaceChildren(...Object.entries(words).sort(([a],[b])=>a.localeCompare(b)).map(([k,v])=>new Option(v[0],k)))
+let saved;try{saved=localStorage.getItem('arcaeLang')}catch{}
+l.value=(saved&&match(saved))||match(navigator.language)||fallback
+let t
+function draw(){
+ t=words[l.value]||words.en
+ document.documentElement.lang=l.value
+ document.title='Arcae · '+t[1]
+ l.setAttribute('aria-label',t[28])
+ for(const [sel,i] of [['h1',1],['p',2],['label',3],['#notice',27],['#support',25],['#src',26]])$(sel).textContent=t[i]
+ b.textContent=t[p.type==='password'?4:5]
+ $('button[type=submit]').disabled=false
+ $('button[type=submit]').textContent=t[6]+' →'
+ $('#msg').textContent=err==='wrong'?t[7]:err==='busy'?t[8]:''
+}
+l.onchange=()=>{draw();try{localStorage.setItem('arcaeLang',l.value)}catch{}}
+b.onclick=()=>{p.type=p.type==='password'?'text':'password';draw();p.focus()}
+$('form').onsubmit=()=>{const go=$('button[type=submit]');go.disabled=true;go.textContent=t[9]}
+window.onpageshow=draw;draw()
 </script></body></html>

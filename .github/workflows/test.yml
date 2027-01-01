@@ -11,12 +11,21 @@ jobs:
   verify:
     runs-on: windows-latest
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v6
         with:
           persist-credentials: false
       - uses: actions/setup-go@v6
         with:
           go-version-file: go.mod
+      - name: Check installer languages
+        shell: powershell
+        run: |
+          python scripts/catalog.py
+          git diff --exit-code install.ps1
+          Get-Content web/messages.txt -Encoding UTF8 | ForEach-Object {
+            $id = $_.Split('|')[0]
+            ./install.ps1 -Preview -Language $id
+          }
       - run: go vet ./...
       - run: go test -v ./...
       - run: go build -trimpath -o arcae.exe .

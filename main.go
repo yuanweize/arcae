@@ -33,6 +33,7 @@ import (
 var ui embed.FS
 
 type Config struct {
+	Language                                                     string
 	Mode, Address, Host, Cert, Key, Salt, Hash, EngineToken, App string
 	Auto                                                         bool
 }
@@ -69,108 +70,97 @@ func ask(q, d string) string {
 	return s
 }
 func secret() string {
-	fmt.Print("  Pairing secret (hidden) > ")
+	fmt.Print("  " + words(language())[3] + " (***) > ")
 	b, e := term.ReadPassword(int(os.Stdin.Fd()))
 	fmt.Println()
 	must(e)
 	return string(b)
 }
 func valid(p string, public bool) bool {
-	return len(p) <= 128 && (len(p) >= 16 || (!public && regexp.MustCompile("^[0-9]{4,12}$").MatchString(p)))
+	return strong(p, public)
 }
 func setup(app string) {
-	fmt.Println("\n  ARCAE   /   WINDOWS GATEWAY     01    ACCESS\n  --------------------------------------------\n  1  This PC only        2  Home LAN\n  3  Tailscale           4  Public HTTPS\n  5  LAN + Tailscale")
-	c := Config{App: app, Salt: token(), EngineToken: token()}
+	lang := language()
+	t := words(lang)
+	fmt.Printf("\n  ARCAE   /   %s   ·   %s\n  -----------------------------------\n", t[19], t[0])
+	fmt.Printf("  1  %s\n  2  %s\n  3  Tailscale\n  4  %s\n  5  %s + Tailscale\n", t[11], t[12], t[13], t[12])
+	fmt.Println(explain(lang, "  Enter accepts the value in brackets. y = yes, n = no.", "  回车采用方括号中的默认值。y 表示是，n 表示否。手机在家使用选 2，外出选 3。", "  按 Enter 採用預設值。y 表示是，n 表示否。在家使用選 2，外出選 3。", "  Enter = [ ]   y = ✓   n = ✗"))
+	c := Config{Language: lang, App: app, Salt: token(), EngineToken: token()}
 	var old Config
 	if b, e := os.ReadFile("config.json"); e == nil {
 		if json.Unmarshal(b, &old) == nil && old.EngineToken != "" {
 			c.EngineToken = old.EngineToken
 		}
 	}
-	c.Mode = ask("Access mode", "1")
+	for {
+		c.Mode = ask(t[10], "1")
+		if len(c.Mode) == 1 && strings.Contains("12345", c.Mode) {
+			break
+		}
+		fmt.Println(t[23])
+	}
 	switch c.Mode {
 	case "1":
 		c.Address = "127.0.0.1:8787"
 	case "2", "3", "5":
-		a, _ := net.InterfaceAddrs()
-		var home, tail string
-		for _, v := range a {
-			p, e := netip.ParsePrefix(v.String())
-			if e != nil || !p.Addr().Is4() {
-				continue
-			}
-			if p.Addr().IsPrivate() {
-				fmt.Println("  LAN        ", p)
-				if home == "" {
-					home = p.Addr().String()
-				}
-			} else if cg.Contains(p.Addr()) {
-				tail = p.Addr().String()
-				fmt.Println("  Tailscale  ", p)
-			}
-		}
 		var addrs []string
 		if c.Mode != "3" {
-			ip := ask("LAN IPv4", home)
-			a, e := netip.ParseAddr(ip)
-			if e != nil || !a.Is4() || !a.IsPrivate() {
-				log.Fatal("Expected a private IPv4 address")
-			}
-			addrs = append(addrs, ip+":8787")
+			addrs = append(addrs, pickIP(t, false)+":8787")
 		}
 		if c.Mode != "2" {
-			ip := ask("Tailscale IPv4", tail)
-			a, e := netip.ParseAddr(ip)
-			if e != nil || !cg.Contains(a) {
-				log.Fatal("Expected a Tailscale IPv4 address")
-			}
-			addrs = append(addrs, ip+":8787")
+			addrs = append(addrs, pickIP(t, true)+":8787")
 		}
 		c.Address = strings.Join(addrs, ",")
 	case "4":
 		c.Address = "0.0.0.0:8443"
-		name := strings.ToLower(ask("Public DNS name", ""))
+		name := strings.ToLower(ask(explain(lang, "Public DNS name", "公网域名", "公開網域名稱", "DNS"), ""))
 		if !regexp.MustCompile("^[a-z0-9-]+([.][a-z0-9-]+)+$").MatchString(name) {
-			log.Fatal("Invalid hostname")
+			log.Fatal(t[23] + " DNS")
 		}
 		c.Host = name + ":8443"
-		c.Cert = ask("Full chain PEM path", "")
-		c.Key = ask("Private key PEM path", "")
+		c.Cert = ask(explain(lang, "Full chain PEM path", "完整证书链 PEM 路径", "完整憑證鏈 PEM 路徑", "fullchain.pem"), "")
+		c.Key = ask(explain(lang, "Private key PEM path", "私钥 PEM 路径", "私密金鑰 PEM 路徑", "privkey.pem"), "")
 		pair, e := tls.LoadX509KeyPair(c.Cert, c.Key)
 		must(e)
 		must(pair.Leaf.VerifyHostname(name))
 		if time.Now().After(pair.Leaf.NotAfter) || time.Now().Before(pair.Leaf.NotBefore) {
-			log.Fatal("Invalid certificate dates")
+			log.Fatal(t[23] + " TLS")
 		}
-		if ask("Internet exposure grants full editor access. Type HTTPS to continue", "cancel") != "HTTPS" {
-			log.Fatal("Cancelled")
+		if ask(t[24], "—") != "HTTPS" {
+			log.Fatal(t[19] + " ×")
 		}
 	default:
 		log.Fatal("Unknown mode")
 	}
-	fmt.Println("\n  02    PAIRING   /   4-12 digits or 16+ characters\n  Public HTTPS requires 16+ characters.")
+	fmt.Println("\n  02   " + t[3])
+	fmt.Println(explain(lang, "  Private: 4–12 digits or a passphrase of 16+ characters. Public: 16+ characters. Max 128 UTF-8 bytes.", "  内网可用 4–12 位数字或至少 16 个字符的口令。公网只能用后者。最多 128 个 UTF-8 字节。输入时不会显示字符。", "  內網可用 4–12 位數字或至少 16 個字元的密碼。公開模式只能用後者。最多 128 個 UTF-8 位元組。輸入時不顯示字元。", "  PIN 4–12 (0–9) / 🔑 ≥16  ·  HTTPS ≥16  ·  UTF-8 ≤128 B"))
 	var p string
-	if ask("Generate a random fixed secret? y/n", "n") == "y" {
+	if yes(t[14], t) {
 		p = token()[:24]
-		fmt.Println("  Save this secret now:", p)
+		fmt.Println("  " + t[17] + " → " + p)
+		ask(t[16], "Enter")
 	} else {
-		p = secret()
-		if !valid(p, c.Mode == "4") {
-			log.Fatal("Invalid secret length or format")
-		}
-		fmt.Println("  Confirm")
-		if p != secret() {
-			log.Fatal("Mismatch")
+		for {
+			p = secret()
+			if !valid(p, c.Mode == "4") {
+				fmt.Println(t[23])
+				continue
+			}
+			fmt.Println("  " + t[16])
+			if p == secret() {
+				break
+			}
+			fmt.Println(t[7])
 		}
 	}
 	c.Hash = hash(p, c.Salt)
-	c.Auto = strings.EqualFold(ask("Start silently at Windows sign-in? y/n", "n"), "y")
+	c.Auto = yes(t[15], t)
 	b, e := json.MarshalIndent(c, "", "  ")
 	must(e)
 	must(os.WriteFile("config.new", b, 0600))
 	must(os.Rename("config.new", "config.json"))
 	for _, addr := range strings.Split(c.Address, ",") {
-		fmt.Println("  Ready   ", origin(c, addr))
+		fmt.Println("  "+t[20]+"  → ", origin(c, addr))
 	}
 }
 
@@ -257,7 +247,7 @@ func wake(c Config) bool {
 	return false
 }
 func main() {
-	if len(os.Args) == 3 && os.Args[1] == "setup" {
+	if len(os.Args) >= 3 && os.Args[1] == "setup" {
 		setup(os.Args[2])
 		return
 	}
@@ -293,6 +283,7 @@ func main() {
 	select {}
 }
 func handler(c Config, addr string) http.Handler {
+	login := screen(c.Language)
 	base := origin(c, addr)
 	u, _ := url.Parse(base)
 	secure := u.Scheme == "https"
@@ -336,10 +327,10 @@ func handler(c Config, addr string) http.Handler {
 			return
 		}
 		page := func(status int, msg string) {
-			b, _ := ui.ReadFile("web/index.html")
+
 			w.Header().Set("Content-Type", "text/html; charset=utf-8")
 			w.WriteHeader(status)
-			io.WriteString(w, strings.ReplaceAll(string(b), "{{error}}", msg))
+			io.WriteString(w, strings.ReplaceAll(login, "{{error}}", msg))
 		}
 		if r.Method != "POST" {
 			switch r.URL.Path {
@@ -412,7 +403,7 @@ func handler(c Config, addr string) http.Handler {
 			return
 		}
 		if !wake(c) {
-			http.Error(w, "Engine unavailable. Close other editor instances and check the Windows installation.", 503)
+			http.Error(w, explain(c.Language, "Close other editor instances and check your installation.", "无法启动编辑器。请关闭其他 Save Garage 实例，再检查安装目录。", "無法啟動編輯器。請關閉其他實例後重試。", words(c.Language)[19]+" ×  ·  TCP 7283  ·  gateway.log"), 503)
 			return
 		}
 		proxy.ServeHTTP(w, r)
