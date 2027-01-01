@@ -8,6 +8,8 @@ if (-not [IO.Path]::IsPathRooted($Root)) { throw 'Use an absolute installation p
 $ProgressPreference = 'SilentlyContinue'
 $version = 'v0.1.0'
 $expected = 'bb48c5306afd44dce671a2d7aac8ccea68c002d1fe39cd9ec432f193d8bf7fcf'
+New-Item -ItemType Directory -Force -Path $Root | Out-Null
+$Root = (Get-Item -LiteralPath $Root).FullName
 $exe = Join-Path $Root "arcae-$version.exe"
 $launcher = Join-Path $Root 'Start Arcae.lnk'
 $startup = Join-Path ([Environment]::GetFolderPath('Startup')) 'Arcae.lnk'
@@ -21,7 +23,6 @@ function Receive-CheckedFile($Url,$File,$Sha) {
         Move-Item -LiteralPath $tmp -Destination $File -Force
     } finally { if (Test-Path -LiteralPath $tmp) { Remove-Item -LiteralPath $tmp } }
 }
-New-Item -ItemType Directory -Force -Path $Root | Out-Null
 Write-Host "Arcae $version | Checking gateway and official upstream package"
 Receive-CheckedFile "https://github.com/yuanweize/arcae/releases/download/$version/arcae-win-x64.exe" $exe $expected
 Receive-CheckedFile "https://github.com/yuanweize/arcae/releases/download/$version/favicon.ico" "$Root\arcae.ico" "307520ab5778f49b0e35b7f578d8cef210fdfb01926c3f9ab96080bf77fcf7e3"
