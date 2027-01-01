@@ -1,0 +1,15 @@
+Co se stane, když z telefonu pošlu dva požadavky najednou a aplikace na počítači ještě neběží?
+
+Při vývoji Arcae jsem chtěl mít přístup k lokálnímu editoru Save Garage z mobilu i z Macu, aniž by editor musel na Windows běžet celý den.
+
+V Go jsem proto napsal malou bránu, která funguje jako reverzní proxy. Doma se k ní připojuji přes místní síť, mimo domov přes Tailscale. Samotný editor naslouchá jen na 127.0.0.1.
+
+Nejzajímavější byl první požadavek po spárování. Prohlížeč jich může poslat několik souběžně. Spuštění editoru proto chrání mutex. Zatímco první požadavek čeká na otevření portu, ostatní počkají a pak využijí stejný proces.
+
+V GitHub Actions na Windows ověřuji i to, co se stát nemá. Otevření párovací stránky nesmí editor spustit. Po spárování má požadavek přes bránu vrátit HTTP 200, zatímco přímý přístup ke stejnému API bez tokenu má skončit HTTP 403.
+
+Jak řešíte spouštění služeb na vyžádání ve Windows vy?
+
+https://github.com/yuanweize/arcae
+
+#Golang #Windows #SoftwareEngineering #OpenSource
