@@ -1,0 +1,1 @@
+Please include the Windows version, Arcae release, upstream release, access mode, browser and reproduction steps. Remove account details, secrets, cookies, addresses and save data. Never attach config.json.

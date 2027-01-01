@@ -1,0 +1,21 @@
+name: Upstream sync
+on:
+  schedule:
+    - cron: '21 */6 * * *'
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency: upstream-mirror
+jobs:
+  sync:
+    if: github.repository == 'yuanweize/arcae'
+    runs-on: ubuntu-latest
+    steps:
+      - name: Fast-forward the clean main branch
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -eu
+          gh api -X POST repos/yuanweize/arcae/merge-upstream -f branch=main
+          test "$(gh api repos/yuanweize/arcae/commits/main --jq .sha)" = "$(gh api repos/NotHGM/save-garage/commits/main --jq .sha)"
+          gh api repos/NotHGM/save-garage/releases/latest --jq .tag_name

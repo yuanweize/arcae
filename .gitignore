@@ -1,0 +1,8 @@
+*.exe
+*.log
+config.json
+config.new
+*.pem
+*.key
+.DS_Store
+*.zip
