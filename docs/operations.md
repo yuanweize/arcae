@@ -34,3 +34,15 @@ Close the editor before rerunning install.ps1. The installer reuses an existing 
 ## Remove
 
 Exit the editor and stop the Arcae process in Task Manager. Delete only the Arcae shortcut in shell:startup and your Arcae installation directory after backing up anything you need. Remove inbound rules named Arcae in Windows Firewall, including any previous scopes when changing network modes. Keep the separate SaveGarage data directory, which holds your saves and backups.
+
+## Translations and reproducible docs
+
+The [language index](../LANGUAGES.md) links to the localized guides. The first menu accepts a number or code. Add `-Language cs` to skip it or `-Preview` to test without installation. Browser language selection is independent of the Windows setting. To change it, use the selector in the pairing header. The official editor has a separate language menu.
+
+Translate one row in web/messages.txt and scripts/guides.txt. Preserve field order. The English and two Chinese long-form guides are maintained by hand. Run the following in the repository root before committing. Use UTF-8 for source strings. Keep the generated PowerShell file ASCII-safe for legacy console hosts.
+
+```sh
+python3 scripts/catalog.py
+python3 scripts/guides.py
+go test ./...
+```

@@ -6,3 +6,4 @@ config.new
 *.key
 .DS_Store
 *.zip
+__pycache__/

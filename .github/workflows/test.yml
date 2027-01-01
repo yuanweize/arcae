@@ -21,7 +21,8 @@ jobs:
         shell: powershell
         run: |
           python scripts/catalog.py
-          git diff --exit-code install.ps1
+          python scripts/guides.py
+          git diff --exit-code -- install.ps1 README*.md LANGUAGES.md
           Get-Content web/messages.txt -Encoding UTF8 | ForEach-Object {
             $id = $_.Split('|')[0]
             ./install.ps1 -Preview -Language $id
